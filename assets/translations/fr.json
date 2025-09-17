@@ -1,0 +1,107 @@
+{
+  "app_title": "Spodoptera Detection App",
+  "language_selected": "Langue sélectionnée : {}",
+
+  "settings_user_profile_title": "Profil",
+  "settings_user_profile_last_name": "Nom",
+  "settings_user_profile_first_name": "Prénoms",
+  "settings_user_profile_email": "E-mail",
+  "profile_message_1": "Veuillez remplir tous les champs",
+  "profile_message_2": "Profil enregistré avec succès",
+  "profile_message_3": "Ce profil existe déjà.",
+  "settings_device_profiles_title": "Profils de l'appareil",
+  "settings_no_profiles": "Aucun profil trouvé pour cet appareil",
+  "add_profile_title": "Ajouter un profil",
+  "button_save": "Enregistrer",
+  "add_profile_button": "Ajouter un profil",
+  "cancel": "Retour",
+
+  "settings_language": "Langue",
+
+  "nav_home": "Accueil",
+  "nav_encyclopedia": "Encyclopédie",
+  "nav_settings": "Paramètres",
+
+  "welcome_message": "Soyez les bienvenues!",
+  "intro_paragraph_1": "Spodoptera Frugiperda Detection App permet aux agriculteurs de détecter la présence de Spodoptera frugiperda, de recevoir des conseils de gestion agroécologique, de contribuer à une base de données participative et de profiter d'une interface multilingue simple d'utilisation.",
+  "intro_paragraph_2": "Vous pouvez choisir de prendre une photo de la chenille avec votre appareil photo ou d'importer une image depuis votre galerie pour lancer l'analyse.",
+
+  "option_camera_desc": "Prendre une photo",
+  "option_gallery_desc": "Télécharger une image",
+
+  "no_photo_taken": "Aucune photo prise !",
+  "no_photo_selected": "Aucune photo sélectionnée !",
+
+  "photo_analysis_title": "Analyse de l'image",
+  "choose_other_image": "Choisir une autre image",
+
+  "analyzing": "Analyse en cours...",
+  "start_analysis": "Lancer l'analyse",
+  "restart_analysis": "Relancer l'analyse",
+  "analysis_error_reading_image": "Une erreur est survenue. Impossible de lire l'image.",
+  "analysis_failed": "Nous n'avons pas détecté les larves.",
+  "analysis_default_result": "Analyse terminée, aucun résultat spécifique.",
+  "analysis_error_user_Id": "Utilisateur non connecté",
+  "analysis_error_user_position": "Impossible de récupérer votre position GPS.",
+
+  "immediate_recommendations": "Recommandations immédiates",
+  "rcdt_1": "Pulvérisation ciblée tôt le matin (5h–7h) ou en fin de journée (17h–19h) avec extrait de neem, baume de cajou ou Topbio (2L/ha).",
+  "rcdt_2": "Cibler le cœur de la plante.",
+  "rcdt_3": "Répéter après 5–7 jours si nécessaire.",
+  "rcdt_4": "Surveiller tous les 3 jours.",
+  "rcdt_5": "Préserver les auxiliaires (coccinelles, fourmis, larves de syrphes, parasitoïdes).",
+  "rcdt_6": "Éviter les insecticides chimiques.",
+  "rcdt_7": "Couper et enfouir les feuilles très endommagées.",
+  "rcdt_8": "Apporter du compost.",
+  "rcdt_9": "Nettoyer les bordures de parcelles.",
+  "rcdt_10": "Alerte météo si température > 27°C : risque d’émergence accru.",
+
+  "confirm_detection_explanation": "Le bouton ci dessous permet de confirmer si la détection affichée est correcte.",
+  "confirm_detection_button": "Valider la détection",
+  "detection_confirmation_title": "Confirmation de la détection",
+  "detection_confirmation_message": "La détection est-elle correcte ?",
+  "no": "Non",
+  "yes": "Oui",
+
+  "about_app_version_title": "Version de l'application",
+  "about_app_version_value": "Version {}",
+
+  "about_app_section_title": "À propos de l'application",
+  "about_app_paragraph_1": "Cette application permet d'analyser des images pour détecter la présence de Spodoptera frugiperda, un ravageur agricole.",
+  "about_app_paragraph_2": "Elle utilise un modèle YOLO (You Only Look Once) entraîné pour analyser les images téléchargées et indiquer si le ravageur est détecté ou non.",
+  "about_app_paragraph_3": "En cas de détection, des mesures correctives sont fournies pour aider à gérer l'infestation.",
+  "about_app_paragraph_4": "Conçue pour les agriculteurs et experts agricoles, cette application offre une solution simple pour surveiller les cultures et prendre des décisions éclairées.",
+
+  "about_developers_title": "Développeurs",
+  "about_developers_paragraph": "FPF IT Services est une entreprise basée en Afrique au Bénin et spécialisée dans les Technologies de l'information et de la Communication.",
+  "about_developers_contacts": "Contacts : (+229) 0152747455 - 0152697137 - 0161528962",
+  "about_developers_email": "Email : fpfitservice@gmail.com",
+  "about_developers_website": "Site web : https://fpf-it-services.vercel.app/",
+
+  "about_privacy_policy_title": "Politique de confidentialité",
+  "about_privacy_policy_text": "Consultez notre politique de confidentialité pour en savoir plus sur la gestion de vos données.",
+
+  "about_legal_notices_title": "Mentions légales",
+  "about_legal_notices_text": "Consultez nos mentions légales pour plus d'informations sur les conditions d'utilisation.",
+
+
+  "text_img_dico_1": "Images",
+  "text_img_dico_2": "Image",
+
+  "presentation_spodoptera_title": "Présentation du Spodoptera frugiperda",
+  "presentation_spodoptera_desc": "Le Spodoptera frugiperda, ou ver de l’épi, est un ravageur agricole redoutable s’attaquant au maïs, sorgho et d’autres cultures. Il est capable de parcourir de longues distances et se reproduit rapidement. Le Spodoptera frugiperda est originaire des Amériques, mais il s’est rapidement propagé en Afrique, en Asie et dans certaines régions d’Océanie. Son extension rapide menace de nombreuses cultures dans les zones tropicales et subtropicales.",
+
+  "life_cycle_title": "Cycle de vie",
+  "life_cycle_desc": "Le Spodoptera frugiperda passe par quatre stades : œuf, larve (le stade le plus destructeur), chrysalide et papillon adulte. La durée complète du cycle dépend fortement de la température, variant de 30 à 60 jours selon les conditions climatiques. Le papillon pond ses œufs principalement sur le dessous des feuilles. Les larves s’attaquent ensuite aux feuilles, puis au cœur des plantes. Le ravageur est surtout actif la nuit, ce qui complique la surveillance. Les pics d’infestation surviennent souvent pendant les saisons chaudes et humides.",
+
+  "infestation_signs_title": "Signes d'infestation",
+  "infestation_signs_desc": "Les signes d'infestation incluent des trous irréguliers dans les feuilles, la présence de déjections brunâtres, et de jeunes larves nichées dans le cœur des plantes. L'intensité des dégâts augmente avec l'âge des larves.",
+
+  "control_methods_title": "Méthodes de lutte agroécologique",
+  "control_methods_desc": "Pour lutter de manière agroécologique contre le Spodoptera frugiperda, plusieurs méthodes complémentaires peuvent être mises en œuvre :\n\n1. Mesures mécaniques : repérer et écraser manuellement les larves visibles. En cas de forte infestation ou de présence d'œufs, retirer les plants infectés et les enfouir profondément dans le sol afin d’interrompre le cycle de développement du ravageur.\n\n2. Produits traditionnels recommandés : préparer un mélange de charbon de bois finement broyé et de sel de cuisine, à pulvériser directement sur les plants (notamment sur le maïs, au niveau de la cornée). Ce traitement naturel perturbe l’activité des larves et limite leur développement.\n\n3. Biopesticides : pulvériser des extraits de neem, de baume de cajou ou le biopesticide Topbio tôt le matin (entre 5h et 7h) ou en fin de journée (entre 17h et 19h), en ciblant le cœur des plantes où les larves se cachent. Appliquer Topbio à raison de 2 litres par hectare, dans les 24 heures suivant sa préparation. Répéter le traitement après 5 à 7 jours si nécessaire.\n\n4. Suivi et hygiène culturale : inspecter régulièrement les parcelles (tous les 3 jours) pour détecter rapidement toute réinfestation. Couper et enfouir les feuilles fortement attaquées, ajouter du compost pour renforcer la santé des plants, et nettoyer les bordures des champs pour éliminer les zones-refuges.\n\n5. Préservation de la biodiversité utile : favoriser la présence des ennemis naturels comme les coccinelles, les fourmis, les punaises prédatrices, les larves de syrphes et les parasitoïdes. Ceux-ci jouent un rôle clé dans la régulation naturelle des populations de Spodoptera.\n\n6. Précautions climatiques : redoubler de vigilance lorsque les températures dépassent 27°C, car ces conditions favorisent l’émergence rapide des larves et accélèrent leur développement.\n\nImportant : Eviter totalement l’usage d’insecticides chimiques, qui détruisent les auxiliaires naturels. De plus l’utilisation répétée d’insecticides chimiques a favorisé le développement de résistances chez Spodoptera frugiperda. La lutte intégrée, combinant méthodes mécaniques, biologiques et culturales, est la stratégie la plus efficace pour gérer ce ravageur durablement.",
+
+  "natural_enemies_title": "Ennemis naturels utiles",
+  "natural_enemies_desc": "Les auxiliaires naturels tels que les punaises prédatrices, les larves de syrphes, les parasitoïdes et les fourmis jouent un rôle essentiel dans la régulation des populations de Spodoptera frugiperda, en s’attaquant aux œufs, aux jeunes larves et parfois aux adultes. Favoriser leur présence permet un contrôle biologique durable et limite le recours aux traitements.",
+
+  "loading_text": "Détection en cours, patientez !"
+}

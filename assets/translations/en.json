@@ -1,0 +1,106 @@
+{
+  "app_title": "Spodoptera Detection App",
+  "language_selected": "Selected language: {}",
+
+  "settings_user_profile_title": "User profile",
+  "settings_user_profile_last_name": "Lastname",
+  "settings_user_profile_first_name": "Firstname",
+  "settings_user_profile_email": "Email",
+  "profile_message_1": "Please fill in all fields",
+  "profile_message_2": "Profile saved successfully",
+  "profile_message_3": "This profile already exists.",
+  "settings_device_profiles_title": "Device Profiles",
+  "settings_no_profiles": "No profiles found for this device",
+  "add_profile_title": "Add profile",
+  "button_save": "Save",
+  "add_profile_button": "Add profile",
+  "cancel": "Back",
+
+  "settings_language": "Language",
+
+  "nav_home": "Home",
+  "nav_encyclopedia": "Encyclopedia",
+  "nav_settings": "Settings",
+
+  "welcome_message": "Welcome!",
+  "intro_paragraph_1": "Spodoptera Frugiperda Detection App helps farmers detect Spodoptera frugiperda, receive agroecological management advice, contribute to a participatory data platform, and benefit from a user-friendly multilingual interface.",
+  "intro_paragraph_2": "You can choose to take a photo of the larva with your camera or import an image from your gallery to start the analysis.",
+
+  "option_camera_desc": "Take picture",
+  "option_gallery_desc": "Upload image",
+
+  "no_photo_taken": "No photo taken!",
+  "no_photo_selected": "No photo selected!",
+
+  "photo_analysis_title": "Image Analysis",
+  "choose_other_image": "Choose another image",
+
+  "analyzing": "Analysis in progress...",
+  "start_analysis": "Start analysis",
+  "restart_analysis": "Restart analysis",
+  "analysis_error_reading_image": "An error occurred. Unable to read the image.",
+  "analysis_failed": "No larvae detected.",
+  "analysis_default_result": "Analysis completed, no specific result.",
+  "analysis_error_user_Id": "User not logged in",
+  "analysis_error_user_position": "Unable to retrieve your GPS position.",
+
+  "immediate_recommendations": "Immediate recommendations",
+  "rcdt_1": "Targeted spraying early in the morning (5–7 a.m.) or late in the day (5–7 p.m.) with neem extract, cashew balm, or Topbio (2L/ha).",
+  "rcdt_2": "Target the heart of the plant.",
+  "rcdt_3": "Repeat after 5–7 days if necessary.",
+  "rcdt_4": "Monitor every 3 days.",
+  "rcdt_5": "Protect beneficial insects (ladybugs, ants, hoverfly larvae, parasitoids).",
+  "rcdt_6": "Avoid chemical insecticides.",
+  "rcdt_7": "Cut and bury severely damaged leaves.",
+  "rcdt_8": "Add compost.",
+  "rcdt_9": "Clean up plot edges.",
+  "rcdt_10": "Weather alert if temperature > 27°C: increased risk of emergence.",
+
+  "confirm_detection_explanation": "The button below allows you to confirm whether the displayed detection is correct.",
+  "confirm_detection_button": "Validate the detection",
+  "detection_confirmation_title": "Detection confirmation",
+  "detection_confirmation_message": "Is the detection correct?",
+  "no": "No",
+  "yes": "Yes",
+
+  "about_app_version_title": "App Version",
+  "about_app_version_value": "Version {}",
+
+  "about_app_section_title": "About the Application",
+  "about_app_paragraph_1": "This application analyzes images to detect the presence of Spodoptera frugiperda, an agricultural pest.",
+  "about_app_paragraph_2": "It uses a YOLO (You Only Look Once) model trained to analyze uploaded images and indicate whether the pest is detected or not.",
+  "about_app_paragraph_3": "If detected, corrective measures are provided to help manage the infestation.",
+  "about_app_paragraph_4": "Designed for farmers and agricultural experts, this application offers a simple solution to monitor crops and make informed decisions.",
+
+  "about_developers_title": "Developers",
+  "about_developers_paragraph": "FPF IT Services is a company based in Benin, Africa, specializing in Information and Communication Technologies.",
+  "about_developers_contacts": "Contacts: (+229) 0152747455 - 0152697137 - 0161528962",
+  "about_developers_email": "Email: fpfitservice@gmail.com",
+  "about_developers_website": "Website: https://fpf-it-services.vercel.app/",
+
+  "about_privacy_policy_title": "Privacy Policy",
+  "about_privacy_policy_text": "Check our privacy policy to learn more about how your data is managed.",
+
+  "about_legal_notices_title": "Legal Notices",
+  "about_legal_notices_text": "Check our legal notices for more information about the terms of use.",
+
+
+  "text_img_dico_1": "Pictures",
+  "text_img_dico_2": "Picture",
+  "presentation_spodoptera_title": "Introduction to Spodoptera frugiperda",
+  "presentation_spodoptera_desc": "Spodoptera frugiperda, or corn earworm, is a serious agricultural pest that attacks corn, sorghum, and other crops. It is capable of traveling long distances and reproduces rapidly. Spodoptera frugiperda is native to the Americas, but has rapidly spread to Africa, Asia, and parts of Oceania. Its rapid spread threatens many crops in tropical and subtropical areas.",
+
+  "life_cycle_title": "Life Cycle",
+  "life_cycle_desc": "Spodoptera frugiperda passes through four stages: egg, larva (the most destructive stage), pupa, and adult moth. The complete life cycle is highly temperature-dependent, varying from 30 to 60 days depending on climatic conditions. The moth lays its eggs mainly on the underside of leaves. The larvae then attack the leaves, then the heart of the plants. The pest is most active during the night, which complicates monitoring. Peak infestations often occur during hot and humid seasons.",
+
+  "infestation_signs_title": "Signs of Infestation",
+  "infestation_signs_desc": "Signs of infestation include irregular holes in the leaves, the presence of brownish droppings, and young larvae nesting in the heart of the plants. The intensity of damage increases with the age of the larvae.",
+
+  "control_methods_title": "Agroecological Control Methods",
+  "control_methods_desc": "To control Spodoptera frugiperda agroecologically, several complementary methods can be implemented:\n\n1. Mechanical measures: manually locate and crush visible larvae. In case of heavy infestation or presence of eggs, remove infected plants and bury them deep in the soil to interrupt the pest's development cycle.\n\n2. Recommended traditional products: prepare a mixture of finely ground charcoal and table salt, to be sprayed directly on the plants (especially on corn, at the cornea). This natural treatment disrupts the activity of the larvae and limits their development.\n\n3. Biopesticides: spray neem extracts, cashew balm or the biopesticide Topbio early in the morning (between 5 a.m. and 7 a.m.) or at the end of the day (between 5 p.m. and 7 p.m.), targeting the heart of the plants where the larvae hide. Apply Topbio at a rate of 2 liters per hectare, within 24 hours of preparation. Repeat the treatment after 5 to 7 days if necessary. 4. Monitoring and cultural hygiene: regularly inspect plots (every 3 days) to quickly detect any reinfestation. Cut and bury heavily attacked leaves, add compost to strengthen plant health, and clean field edges to eliminate refuge areas. 5. Preservation of beneficial biodiversity: encourage the presence of natural enemies such as ladybugs, ants, predatory bugs, hoverfly larvae and parasitoids. These play a key role in the natural regulation of Spodoptera populations. 6. Climatic precautions: be extra vigilant when temperatures exceed 27°C, as these conditions favor the rapid emergence of larvae and accelerate their development.\n\nImportant: Completely avoid the use of chemical insecticides, which destroy natural auxiliaries. In addition, repeated use of chemical insecticides has encouraged the development of resistance in Spodoptera frugiperda. Integrated pest management, combining mechanical, biological, and cultural methods, is the most effective strategy for managing this pest sustainably.",
+
+  "natural_enemies_title": "Useful Natural Enemies",
+  "natural_enemies_desc": "Natural auxiliaries such as predatory bugs, hoverfly larvae, parasitoids, and ants play a vital role in regulating Spodoptera frugiperda populations by attacking eggs, young larvae, and sometimes adults. Encouraging their presence allows for sustainable biological control and limits the need for treatments.",
+
+  "loading_text": "Detection in progress, please wait !"
+}

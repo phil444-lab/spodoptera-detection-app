@@ -1,0 +1,106 @@
+{
+  "app_title": "Azɔwanú e nɔ mɔ xɛví lɛ é",
+  "language_selected": "Gbè e è sɔ́ é: {}",
+
+  "settings_user_profile_title": "Mɛ e nɔ zán é",
+  "settings_user_profile_last_name": "Nyikɔ",
+  "settings_user_profile_first_name": "Nyikɔ nukɔntɔn lɛ",
+  "settings_user_profile_email": "Email",
+  "profile_message_1": "Mi na gbe nu mi xɔsu lɛ",
+  "profile_message_2": "Nǔ e è wlan dó nyikɔ mɛ é ɖó ɖuɖeji jí",
+  "profile_message_3": "Profil élɔ́ ko tíìn.",
+  "settings_device_profiles_title": "Azɔwanu ɔ sín ɖiɖe",
+  "settings_no_profiles": "È mɔ nŭ ɖebu nú azɔwanú élɔ́ ǎ",
+  "add_profile_title": "Gɔ́ nú mɛɖée",
+  "button_save": "sɛ́dó",
+  "add_profile_button": "Gɔ́ nú mɛɖée",
+  "cancel": "Lɛkɔ",
+
+  "settings_language": "Gbè",
+
+  "nav_home": "Xwé",
+  "nav_encyclopedia": "Ensiklopedi",
+  "nav_settings": "Nǔjlajla",
+
+  "welcome_message": "Yí mε!",
+  "intro_paragraph_1": "Spodoptera Frugiperda Detection App nɔ zɔ́n bɔ glesi lɛ nɔ tuùn ɖɔ Spodoptera frugiperda ɖò finɛ, bo nɔ yí wěɖexámɛ dó lee è na kpé nukún dó nǔ lɛ wu gbɔn é wu, bo nɔ d’alɔ ɖò xójlawema e mɛ è nɔ ɖ’alɔ ɖè é ɖé mɛ, lobo nɔ lɛ́ ɖu lè gbè gègě sín xóɖɔɖókpɔ́ e bɔkun bɔ è na zán é tɔn.",
+  "intro_paragraph_2": "Mi hɛn ɔ mi na ɖe fɔto xɛvi ɔ tɔn kpodo fotoɖemɔ mitɔn kpo alo mi na hɛn fɔto ɖe wa sin xɔ mitɔn mɛ bo na do jɛ nu gbéjé kpɔn ji.",
+
+  "option_camera_desc": "Mi ɖe fɔto",
+  "option_gallery_desc": "Sɔ́ ɖiɖe ɖé ɖó jí",
+
+  "no_photo_taken": "È ɖè fɔtó ɖě ǎ!",
+  "no_photo_selected": "È sɔ́ fɔtóo ɖě ǎ!",
+
+  "photo_analysis_title": "Foto_gbéjé kpɔ́n",
+  "choose_other_image": "Sɔ́ ɖiɖe ɖevo",
+
+  "analyzing": "Analyse ɖo yiyi wɛ...",
+  "start_analysis": "Bɛ̌ nǔgbéjékpɔ́ǹ",
+  "restart_analysis": "Vɔ xógbéjékpɔ́n bɛ́",
+  "analysis_error_reading_image": "Nǔwanyido ɖé jɛ. È sixú xa ɖiɖe ɔ ǎ.",
+  "analysis_failed": "Mi mɔ xɛvi ɖebu ǎ.",
+  "analysis_default_result": "Nɔ gbígbéjé kpɔ́n fó‚ è mɔ xósin ɖebu ǎ.",
+  "analysis_error_user_Id": "Mɛ e nɔ zán é byɔ mɛ ǎ",
+  "analysis_error_user_position": "Mi sixú mɔ GPS mitɔn sín tɛnmɛ ǎ.",
+
+  "immediate_recommendations": "Nukplɔnmɛ tlolo",
+  "rcdt_1": "E nɔ fúnfún nǔ dó jǐ ɖò zǎnzǎn tɛɛn (5–7 h) alǒ ɖò zǎnzǎn tɛɛn (5–7 gbadanu) kpodo neem sín sìn, atínkɛ́n cashew tɔn, alǒ Topbio (2L/ha).",
+  "rcdt_2": "Mi lin tamɛ do atín ɔ sin ayi ji.",
+  "rcdt_3": "Mi lɛ vɔ blo azan 5-7 gudo nu e byɔ ɔ.",
+  "rcdt_4": "Kpɔ́n azǎn 3 ɖokpó ɖokpó jí.",
+  "rcdt_5": "Cɔ́ nǔvínúví e nɔ hɛn lè wá lɛ é (aɖɔwé lɛ, xɛví lɛ, xɛví lɛ sín xɛví lɛ, xɛví lɛ).",
+  "rcdt_6": "Mi nyi alɔ nu azɔwanu sinmɛ tɔn lɛ.",
+  "rcdt_7": "Mi sɛ́n bo ɖi ama e gble tawun lɛ e.",
+  "rcdt_8": "Mi zé zunkɔ́ dó mɛ.",
+  "rcdt_9": "Súnsún kɔ́mɛ sín tó lɛ.",
+  "rcdt_10": "Akpáxwé hwenu tɔn nú zozo > 27°C: afɔku ɖaxó ɖé na tɔ́n.",
+
+  "confirm_detection_explanation": "Butɔn ɔ ɖo do ɔ na zɔn bɔ mi na mɔ ɖɔ nuɖe xlɛ ɔ sɔgbe a ji.",
+  "confirm_detection_button": "Mi ɖexlɛ ɖɔ nu e mi mɔ ɔ sɔgbe",
+  "detection_confirmation_title": "Nǔ e è mɔ é",
+  "detection_confirmation_message": "Nǔ e è mɔ é sɔgbe à ?",
+  "no": "Eo",
+  "yes": "Ɛɛn",
+
+  "about_app_version_title": "App ɔ sín alɔkpa",
+  "about_app_version_value": "Version {}",
+
+  "about_app_section_title": "Dó App ɔ wú",
+  "about_app_paragraph_1": "Azɔwanú elɔ nɔ gbéjé ɖiɖe lɛ kpɔ́n bo nɔ mɔ ɖɔ Spodoptera frugiperda, nǔvínúví gle tɔn ɖé ɖò finɛ à jí.",
+  "about_app_paragraph_2": "É nɔ zán YOLO (A nɔ kpɔ́n azɔn ɖokpo géé) sín kpɔ́ndéwú e è kplɔ́n é ɖé dó gbéjé ɖiɖe e è sɔ́ ɖó jí lɛ é kpɔ́n bo nɔ xlɛ́ ɖɔ è mɔ nǔvínúví ɔ alǒ gbɔ.",
+  "about_app_paragraph_3": "Enyi e mɔ ɔ, e na jla nu lɛ ɖo bo na do hɛn azɔn ɔ yi nukɔn.",
+  "about_app_paragraph_4": "E bló nú glesi lɛ kpodo mɛ e tuùn nǔ dó glelilɛ wu lɛ é kpo, bɔ appli enɛ ɔ nɔ na xósin klewun ɖé bɔ è na dó kpɔ́n nǔkún lɛ bo na lɛ́ wá gbeta e sɔgbe lɛ é kɔn.",
+
+  "about_developers_title": "Nǔɖíɖó lɛ",
+  "about_developers_paragraph": "FPF IT Services ɔ, azɔxwe ɖe wɛ bo ɖo Benin, Aflika, bo nɔ kplɔn nu do xoɖiɖɔ kpodo xoɖiɖɔ kpo wu.",
+  "about_developers_contacts": "Azɔwatɔ́ lɛ: (+229) 0152747455 - 0152697137 - 0161528962",
+  "about_developers_email": "Email: fpfitservice@gmail.com",
+  "about_developers_website": "Tɛn Ɛntɛnɛti tɔn: https://fpf-it-services.vercel.app/",
+
+  "about_privacy_policy_title": "Sɛ́n_mɛɖesunɔ tɔn",
+  "about_privacy_policy_text": "Kpɔ́n sɛ́n mɛɖesunɔ tɔn mitɔn lɛ bo mɔ nu jɛ lěe mi nɔ hɛn xo mitɔn lɛ gbɔn e wu.",
+
+  "about_legal_notices_title": "Azɔwanu_sɛ́n tɔn lɛ",
+  "about_legal_notices_text": "Kpɔn gbeɖiɖe mitɔn lɛ bo mɔ nu jɛ mɛ ɖevo lɛ wu ɖo gbeɖiɖe mitɔn lɛ ji.",
+
+
+  "text_img_dico_1": "ɖiɖe lɛ",
+  "text_img_dico_2": "nùdidé",
+  "presentation_spodoptera_title": "Spodoptera frugiperda sin nuɖexlɛ",
+  "presentation_spodoptera_desc": "Spodoptera frugiperda, aló agbade tó mɛ tɔn, glelilɛ sín nǔvínúví ɖaxó ɖé wɛ bo nɔ tɔ́n ahwan agbade, glesi, kpodo jinukún ɖevo lɛ kpo. É nɔ kpéwú bo nɔ yì fí línlín lɛ bo nɔ yawu jì vǐ. Gbɔn Oceanie ɔ, e nɔ yawu gbakpé jinukún gègě ɖò fí e jǐ nɔ ja ɖè lɛ é kpo fí e jǐ nɔ ja ɖè lɛ é kpo sín axɔ́ nu.",
+
+  "life_cycle_title": "Gbɛmɛ xóɖóxámɛ",
+  "life_cycle_desc": "Spodoptera frugiperda nɔ gbɔn akpáxwé ɛnɛ mɛ: azìn, xɛví (akpáxwé e nɔ hɛn nǔ gblé hugǎn é), xɛví kpɛví, kpodo xɛví mɛxomɔ kpo. Gbɛzán tɔn bǐ nɔ ganjɛ jɔhɔn wu tawun, bo nɔ gbɔn vo sín azǎn 30 jɛ 60 jí sɔgbe xá ninɔmɛ ayikúngban ɔ tɔn. Xɛví ɔ nɔ zé xɛví ɔ ɖó xɛví lɛ jí. é nɔ tɔ́n ahwan ama lɛ, enɛ gudo ɔ, atín lɛ sín ayi. Zǎnmɛ wɛ nǔvínúví ɔ nɔ w’azɔ̌ ɖè hugǎn, bɔ enɛ nɔ zɔ́n bɔ è nɔ kpɔ́n nǔ lɛ jí hwɛhwɛ.",
+
+  "infestation_signs_title": "Nǔ e nɔ zɔ́n bɔ è nɔ jɛ azɔn é",
+  "infestation_signs_desc": "Nǔ e nɔ xlɛ́ ɖɔ azɔnkwín ɔ ko hɛn nǔ gblé dó mɛ wu é wɛ nyí do e ma ɖò jlɛ̌ jí ǎ lɛ é ɖò ama lɛ mɛ, jɛ̌ kɔ́nɔ ɖé lɛ ɖò finɛ, bɔ xɛví kpɛví kpɛví lɛ nɔ bló adɔ ɖò atín lɛ sín ayi mɛ. Nǔ e nɔ hɛn nǔ gblé dó atín lɛ wu é nɔ ɖò jijɛji wɛ hwenu e xɛví lɛ ɖò xwè sɔ́ wɛ é.",
+
+  "control_methods_title": "Azɔwanu Ɖɔhun lɛ",
+  "control_methods_desc": "Bo na dó ɖu ɖò Spodoptera frugiperda jí ɖò agroécologie linu ɔ, è sixu zán wlɛnwín ɖevo lɛ :\n\n1. Nǔ e è na wà lɛ é : È na ba xɛví e ɖò wěxo lɛ é kpo alɔ kpo bo na xò ye zlɛ. Nú azɔnkwín ɔ syɛn tawun alǒ azin lɛ ɖò finɛ ɔ, è na ɖè ye síìn bo na dó hɛn atín e mɛ azɔnkwín ɔ ɖè lɛ é gblé.\n\n2. Nǔ e è nɔ kplɔ́n mɛ lɛ é : È nɔ sɔnǔ nú kɔ́ e è xúxú é ɖé kpo jɛ̌ tavo jí tɔn kpo, bo nɔ fúnfún dó atín lɛ jí tlɔlɔ (taji ɔ, ɖò agbade jí, ɖò kɔ́mɛ ɔ). Nǔ enɛ e è nɔ wà ɖò jɔwamɔ linu é nɔ hɛn azɔ̌ e xɛví lɛ, bo nɔ lɛ́ ɖó dogbó nú nukɔnyiyi yetɔn.\n\n3. Biopesticides : Nɔ Topbio ɖò zǎnzǎn tɛɛn (ɖò gan 5 mɛ zǎnzǎn jɛ gan 7 mɛ zǎnzǎn tɛɛn), alǒ ɖò azǎn ɔ sín vivɔnu (ɖò gan 5 mɛ gbadanu kpo gan 7 mɛ gbadanu kpo tɛntin). Nɔ sɔ́ ayi ɖó atín lɛ sín ayi jí fí e xɛví lɛ nɔ hwla ɖè é. Sɔ́ Topbio dó jǐ nú 2 litre ɖò hectare ɖokpo mɛ. Si azǎn lɛ gblé, nɔ Topbio ɖò hope2 mɛ.\n\n4. Kpɔ́n gle lɛ hwɛhwɛ : Azǎn 3 ɖokpo ɖokpo mɛ bo na dó yawu mɔ nǔ jɛ ama e è xò zlɛ. Tawun lɛ é wu, bo na dó zunkɔ́ nú atín lɛ, bo na dó hɛn lanmɛ na nɔ ganji atín lɛ tɔn lidǒ. Lobo na lɛ́ klɔ́ gle lɛ sín tó lɛ, bo na dó ɖè nǔ e nɔ hɛn nǔ gblé dó mɛ wu lɛ é síìn.\n\n5. Wàxɔ́ nú e nɔ hɛn lɛ : È na zin wàxɔ́ nu xɔn xɔn tɔn é wá jí coccinelles, fourmis, punaises prédatrices, larves de syrphes, bo parasitoïdes. Nǔ enɛ nɔ hɛn lɛ é xwi e Spodoptera frugiperda bo wà ní dɔ hɛn.\n\n6. Kɛ́nɔ xòwé : Tɛ́n nɔ ɖò lɛ ɖè ganji nɔ alɔ 27°C, bo hɛn xɛví lɛ nɔ gblé ɖò bɔ́n jɛ jɛ.\n\nNǔ taji: Nɔ nyì alɔ nú nǔ e nɔ hu nǔvínúví lɛ é bǐ mlɛ́mlɛ́, ɖó ye nɔ hɛn nǔ e nɔ d’alɔ mɛ ɖò jɔwamɔ linu lɛ é gblé. Gɔ́ na ɔ, è nɔ zán nǔ e nɔ hu nǔvínúví lɛ é azɔn mɔkpan, bɔ enɛ zɔ́n bɔ Spodoptera frugiperda lɛ jɛ nǔ e nɔ ɖí xwi xá nǔvínúví lɛ é jí. Nǔ e è nɔ zán dó kpé nukún dó nǔvínúví lɛ wu é, ee nɔ xò wlɛnwín macinu tɔn lɛ, nǔɖogbɛ lɛ tɔn kpo aca tɔn lɛ kpo kplé é wɛ nyí wlɛnwín e nyɔ́ hugǎn bɔ è na zán dó kpé nukún dó nǔvínúví enɛ lɛ wu ɖò ali ɖagbe nu é.",
+
+  "natural_enemies_title": "Kɛntɔ gbɛmɛ tɔn ɖagbe lɛ",
+  "natural_enemies_desc": "Alɔdómɛtɔ́ jɔwamɔ tɔn lɛ ɖi xɛvi ɖaxó ɖaxó lɛ, xɛvi xɛvi lɛ, xɛvi lɛ, kpodo xɛvi lɛ kpo nɔ w'azɔ taji ɖo Spodoptera frugiperda sin gbɛta mɛ gbɔn azin lɛ, xɛvi yɔkpɔvu lɛ, kpodo mɛxo lɛ kpo ji. E nɔ do wusyɛn lanmɛ nu ye bɔ ye nɔ ɖo dogbó.",
+
+  "loading_text": "Nǔ e è mɔ é ɖò yiyi wɛ, kɛnklɛn nɔte!"
+}
